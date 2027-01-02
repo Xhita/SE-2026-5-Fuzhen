@@ -1,0 +1,854 @@
+{
+  "started": "2026-12-27T12:01:41.274Z",
+  "engine": "159.0.4402.78",
+  "node": "v24.24.0",
+  "playwright": "1.62.1",
+  "os": "10.0.26300",
+  "cpu": "AMD Ryzen 7 8845H w/ Radeon 780M Graphics",
+  "ramGiB": 31,
+  "cases": {
+    "TC-01": {
+      "result": "PASS",
+      "observed": {
+        "address": "幸福小区",
+        "hospital": "和安医院",
+        "department": "内科",
+        "day": 1,
+        "flex": true,
+        "accompany": true,
+        "remind": true,
+        "contact": "女儿",
+        "mode": "公交"
+      },
+      "screen": "安心复诊\n人工帮助\n模拟练习　不会真实挂号或发短信\n第 3 步　选择时间\n当天暂时没有号\n\n和安医院　内科　12月30日（周三）\n\n其他日期有号，请您自己选。\n\n12月29日（周二） 09:00\n12月29日（周二） 10:30\n12月31日（周四） 14:30\n修改安排\n返回\n取消办理",
+      "state": {
+        "draft": {
+          "address": "幸福小区",
+          "hospital": "和安医院",
+          "department": "内科",
+          "day": 1,
+          "flex": true,
+          "accompany": true,
+          "remind": true,
+          "contact": "女儿",
+          "mode": "公交"
+        },
+        "plan": null,
+        "saved": null,
+        "events": []
+      }
+    },
+    "TC-02": {
+      "result": "PASS",
+      "observed": {
+        "unknown": {
+          "address": "幸福小区",
+          "hospital": "和安医院",
+          "day": 1
+        },
+        "followup": "肾内科未自动归类。周三已保留，星光医院未匹配。改选和安医院后追问科室，未写入"
+      },
+      "screen": "安心复诊\n人工帮助\n模拟练习　不会真实挂号或发短信\n第 2 步　补全安排\n您要看哪个科室？\n\n和安医院　12月30日（周三）\n\n内科\n眼科\n用文字补充\n返回\n取消办理",
+      "state": {
+        "draft": {
+          "address": "幸福小区",
+          "day": 1,
+          "hospital": "和安医院"
+        },
+        "plan": null,
+        "saved": null,
+        "events": []
+      }
+    },
+    "TC-03": {
+      "result": "PASS",
+      "observed": "仅周二两个时段，10:30 进入待确认",
+      "screen": "安心复诊\n人工帮助\n模拟练习　不会真实挂号或发短信\n第 4 步　还没有提交\n请核对复诊安排\n12月29日（周二） 10:30\n医院科室\n和安医院 内科\n建议出发\n09:30 从幸福小区坐公交\n准备材料\n身份证、医保卡、上次病历和检查单\n家属陪同\n需要陪同\n日程提醒\n将创建出发、复诊提醒\n家属通知\n将通知女儿\n\n确认后才会提交模拟预约。仅发送时间和陪同需求。\n\n确认预约并执行以上安排\n修改安排\n返回\n取消办理",
+      "state": {
+        "draft": {
+          "address": "幸福小区",
+          "hospital": "和安医院",
+          "department": "内科",
+          "day": 0,
+          "flex": true,
+          "accompany": true,
+          "remind": true,
+          "contact": "女儿",
+          "mode": "公交"
+        },
+        "plan": {
+          "v": 2,
+          "d": {
+            "address": "幸福小区",
+            "hospital": "和安医院",
+            "department": "内科",
+            "day": 0,
+            "flex": true,
+            "accompany": true,
+            "remind": true,
+            "contact": "女儿",
+            "mode": "公交"
+          },
+          "s": {
+            "day": 0,
+            "time": "10:30"
+          },
+          "depart": "09:30",
+          "materials": "身份证、医保卡、上次病历和检查单"
+        },
+        "saved": null,
+        "events": []
+      }
+    },
+    "TC-04": {
+      "result": "PASS",
+      "observed": {
+        "times": [
+          "12月29日（周二） 09:00",
+          "12月29日（周二） 10:30",
+          "12月31日（周四） 14:30"
+        ],
+        "rejected": "09:00",
+        "selected": "10:30"
+      },
+      "screen": "安心复诊\n人工帮助\n模拟练习　不会真实挂号或发短信\n第 4 步　还没有提交\n请核对复诊安排\n12月29日（周二） 10:30\n医院科室\n和安医院 内科\n建议出发\n09:30 从幸福小区坐公交\n准备材料\n身份证、医保卡、上次病历和检查单\n家属陪同\n需要陪同\n日程提醒\n将创建出发、复诊提醒\n家属通知\n将通知女儿\n\n确认后才会提交模拟预约。仅发送时间和陪同需求。\n\n确认预约并执行以上安排\n修改安排\n返回\n取消办理",
+      "state": {
+        "draft": {
+          "address": "幸福小区",
+          "hospital": "和安医院",
+          "department": "内科",
+          "day": 1,
+          "flex": true,
+          "accompany": true,
+          "remind": true,
+          "contact": "女儿",
+          "mode": "公交"
+        },
+        "plan": {
+          "v": 2,
+          "d": {
+            "address": "幸福小区",
+            "hospital": "和安医院",
+            "department": "内科",
+            "day": 1,
+            "flex": true,
+            "accompany": true,
+            "remind": true,
+            "contact": "女儿",
+            "mode": "公交"
+          },
+          "s": {
+            "day": 0,
+            "time": "10:30"
+          },
+          "depart": "09:30",
+          "materials": "身份证、医保卡、上次病历和检查单"
+        },
+        "saved": null,
+        "events": []
+      }
+    },
+    "TC-05": {
+      "result": "PASS",
+      "observed": "无候选，手动改周四后可选 14:30",
+      "screen": "安心复诊\n人工帮助\n模拟练习　不会真实挂号或发短信\n第 4 步　还没有提交\n请核对复诊安排\n12月31日（周四） 14:30\n医院科室\n和安医院 内科\n建议出发\n13:30 从幸福小区坐公交\n准备材料\n身份证、医保卡、上次病历和检查单\n家属陪同\n需要陪同\n日程提醒\n将创建出发、复诊提醒\n家属通知\n将通知女儿\n\n确认后才会提交模拟预约。仅发送时间和陪同需求。\n\n确认预约并执行以上安排\n修改安排\n返回\n取消办理",
+      "state": {
+        "draft": {
+          "address": "幸福小区",
+          "hospital": "和安医院",
+          "department": "内科",
+          "day": 2,
+          "flex": false,
+          "accompany": true,
+          "remind": true,
+          "contact": "女儿",
+          "mode": "公交"
+        },
+        "plan": {
+          "v": 3,
+          "d": {
+            "address": "幸福小区",
+            "hospital": "和安医院",
+            "department": "内科",
+            "day": 2,
+            "flex": false,
+            "accompany": true,
+            "remind": true,
+            "contact": "女儿",
+            "mode": "公交"
+          },
+          "s": {
+            "day": 2,
+            "time": "14:30"
+          },
+          "depart": "13:30",
+          "materials": "身份证、医保卡、上次病历和检查单"
+        },
+        "saved": null,
+        "events": []
+      }
+    },
+    "TC-06": {
+      "result": "PASS",
+      "observed": {
+        "depart": "09:30",
+        "materials": "身份证、医保卡、上次病历和检查单",
+        "bookings": 1
+      },
+      "screen": "安心复诊\n人工帮助\n模拟练习　不会真实挂号或发短信\n办理结果　仅本次练习有效\n模拟预约成功\n12月29日（周二） 10:30\n医院科室\n和安医院 内科\n建议出发\n09:30 从幸福小区坐公交\n准备材料\n身份证、医保卡、上次病历和检查单\n家属陪同\n需要陪同\n日程提醒\n已建 09:30、10:30\n家属通知\n已通知女儿\n修改预约\n取消预约",
+      "state": {
+        "draft": {
+          "address": "幸福小区",
+          "hospital": "和安医院",
+          "department": "内科",
+          "day": 1,
+          "flex": true,
+          "accompany": true,
+          "remind": true,
+          "contact": "女儿",
+          "mode": "公交"
+        },
+        "plan": null,
+        "saved": {
+          "v": 2,
+          "d": {
+            "address": "幸福小区",
+            "hospital": "和安医院",
+            "department": "内科",
+            "day": 1,
+            "flex": true,
+            "accompany": true,
+            "remind": true,
+            "contact": "女儿",
+            "mode": "公交"
+          },
+          "s": {
+            "day": 0,
+            "time": "10:30"
+          },
+          "depart": "09:30",
+          "materials": "身份证、医保卡、上次病历和检查单",
+          "reminders": [
+            {
+              "day": 0,
+              "at": "09:30"
+            },
+            {
+              "day": 0,
+              "at": "10:30"
+            }
+          ],
+          "message": {
+            "to": "女儿",
+            "day": 0,
+            "time": "10:30",
+            "withFamily": true
+          }
+        },
+        "events": [
+          {
+            "action": "book",
+            "v": 2
+          }
+        ]
+      }
+    },
+    "TC-07": {
+      "result": "PASS",
+      "observed": "回到首页，0 次写入",
+      "screen": "安心复诊\n人工帮助\n模拟练习　不会真实挂号或发短信\n第 1 步　说说您的安排\n您想什么时候复诊？\n输入您的想法，或点下方示例\n下一步\n试一试示例\n一步步选择\n\n练习日期为 2026 年 12 月 29 日至 31 日。请勿输入真实个人信息。",
+      "state": {
+        "draft": {
+          "address": "幸福小区"
+        },
+        "plan": null,
+        "saved": null,
+        "events": []
+      }
+    },
+    "TC-08": {
+      "result": "PASS",
+      "observed": [
+        [
+          {
+            "day": 0,
+            "at": "09:30"
+          },
+          {
+            "day": 0,
+            "at": "10:30"
+          }
+        ],
+        {
+          "to": "女儿",
+          "day": 0,
+          "time": "10:30",
+          "withFamily": true
+        }
+      ],
+      "screen": "安心复诊\n人工帮助\n模拟练习　不会真实挂号或发短信\n办理结果　仅本次练习有效\n模拟预约成功\n12月29日（周二） 10:30\n医院科室\n和安医院 内科\n建议出发\n09:30 从幸福小区坐公交\n准备材料\n身份证、医保卡、上次病历和检查单\n家属陪同\n需要陪同\n日程提醒\n已建 09:30、10:30\n家属通知\n已通知女儿\n修改预约\n取消预约",
+      "state": {
+        "draft": {
+          "address": "幸福小区",
+          "hospital": "和安医院",
+          "department": "内科",
+          "day": 0,
+          "flex": true,
+          "accompany": true,
+          "remind": true,
+          "contact": "女儿",
+          "mode": "公交"
+        },
+        "plan": null,
+        "saved": {
+          "v": 2,
+          "d": {
+            "address": "幸福小区",
+            "hospital": "和安医院",
+            "department": "内科",
+            "day": 0,
+            "flex": true,
+            "accompany": true,
+            "remind": true,
+            "contact": "女儿",
+            "mode": "公交"
+          },
+          "s": {
+            "day": 0,
+            "time": "10:30"
+          },
+          "depart": "09:30",
+          "materials": "身份证、医保卡、上次病历和检查单",
+          "reminders": [
+            {
+              "day": 0,
+              "at": "09:30"
+            },
+            {
+              "day": 0,
+              "at": "10:30"
+            }
+          ],
+          "message": {
+            "to": "女儿",
+            "day": 0,
+            "time": "10:30",
+            "withFamily": true
+          }
+        },
+        "events": [
+          {
+            "action": "book",
+            "v": 2
+          }
+        ]
+      }
+    },
+    "TC-09": {
+      "result": "PASS",
+      "observed": {
+        "first": "PARTIAL",
+        "after": "女儿",
+        "events": [
+          {
+            "action": "book",
+            "v": 2
+          },
+          {
+            "action": "retry",
+            "v": 2
+          }
+        ]
+      },
+      "screen": "安心复诊\n人工帮助\n模拟练习　不会真实挂号或发短信\n办理结果　仅本次练习有效\n模拟预约成功\n12月29日（周二） 10:30\n医院科室\n和安医院 内科\n建议出发\n09:30 从幸福小区坐公交\n准备材料\n身份证、医保卡、上次病历和检查单\n家属陪同\n需要陪同\n日程提醒\n已建 09:30、10:30\n家属通知\n已通知女儿\n修改预约\n取消预约",
+      "state": {
+        "draft": {
+          "address": "幸福小区",
+          "hospital": "和安医院",
+          "department": "内科",
+          "day": 0,
+          "flex": true,
+          "accompany": true,
+          "remind": true,
+          "contact": "女儿",
+          "mode": "公交"
+        },
+        "plan": null,
+        "saved": {
+          "v": 2,
+          "d": {
+            "address": "幸福小区",
+            "hospital": "和安医院",
+            "department": "内科",
+            "day": 0,
+            "flex": true,
+            "accompany": true,
+            "remind": true,
+            "contact": "女儿",
+            "mode": "公交"
+          },
+          "s": {
+            "day": 0,
+            "time": "10:30"
+          },
+          "depart": "09:30",
+          "materials": "身份证、医保卡、上次病历和检查单",
+          "reminders": [
+            {
+              "day": 0,
+              "at": "09:30"
+            },
+            {
+              "day": 0,
+              "at": "10:30"
+            }
+          ],
+          "message": {
+            "to": "女儿",
+            "day": 0,
+            "time": "10:30",
+            "withFamily": true
+          },
+          "failed": false
+        },
+        "events": [
+          {
+            "action": "book",
+            "v": 2
+          },
+          {
+            "action": "retry",
+            "v": 2
+          }
+        ]
+      }
+    },
+    "TC-10": {
+      "result": "PASS",
+      "observed": [
+        "和安医院 周二 10:30",
+        "春晖医院 周四 14:30",
+        [
+          {
+            "day": 2,
+            "at": "13:30"
+          },
+          {
+            "day": 2,
+            "at": "14:30"
+          }
+        ]
+      ],
+      "screen": "安心复诊\n人工帮助\n模拟练习　不会真实挂号或发短信\n办理结果　仅本次练习有效\n模拟预约成功\n12月31日（周四） 14:30\n医院科室\n春晖医院 内科\n建议出发\n13:30 从幸福小区坐公交\n准备材料\n身份证、医保卡、上次病历和检查单\n家属陪同\n需要陪同\n日程提醒\n已建 13:30、14:30\n家属通知\n已通知女儿\n修改预约\n取消预约",
+      "state": {
+        "draft": {
+          "address": "幸福小区",
+          "hospital": "春晖医院",
+          "department": "内科",
+          "day": 2,
+          "flex": true,
+          "accompany": true,
+          "remind": true,
+          "contact": "女儿",
+          "mode": "公交"
+        },
+        "plan": null,
+        "saved": {
+          "v": 6,
+          "d": {
+            "address": "幸福小区",
+            "hospital": "春晖医院",
+            "department": "内科",
+            "day": 2,
+            "flex": true,
+            "accompany": true,
+            "remind": true,
+            "contact": "女儿",
+            "mode": "公交"
+          },
+          "s": {
+            "day": 2,
+            "time": "14:30"
+          },
+          "depart": "13:30",
+          "materials": "身份证、医保卡、上次病历和检查单",
+          "reminders": [
+            {
+              "day": 2,
+              "at": "13:30"
+            },
+            {
+              "day": 2,
+              "at": "14:30"
+            }
+          ],
+          "message": {
+            "to": "女儿",
+            "day": 2,
+            "time": "14:30",
+            "withFamily": true
+          }
+        },
+        "events": [
+          {
+            "action": "book",
+            "v": 2
+          },
+          {
+            "action": "change",
+            "v": 6
+          }
+        ]
+      }
+    },
+    "TC-11": {
+      "result": "PASS",
+      "observed": "保留时仍有预约，确认取消后 saved=null",
+      "screen": "安心复诊\n人工帮助\n模拟练习　不会真实挂号或发短信\n办理结果\n已取消模拟预约\n\n原预约和提醒已移除。\n\n重新办理",
+      "state": {
+        "draft": {
+          "address": "幸福小区"
+        },
+        "plan": null,
+        "saved": null,
+        "events": [
+          {
+            "action": "book",
+            "v": 2
+          },
+          {
+            "action": "cancel",
+            "v": 2
+          }
+        ]
+      }
+    },
+    "TC-12": {
+      "result": "PASS",
+      "observed": {
+        "depart": "13:45",
+        "reminders": 0,
+        "notifications": 0
+      },
+      "screen": "安心复诊\n人工帮助\n模拟练习　不会真实挂号或发短信\n办理结果　仅本次练习有效\n模拟预约成功\n12月31日（周四） 14:30\n医院科室\n春晖医院 眼科\n建议出发\n13:45 从幸福小区坐出租车\n准备材料\n身份证、医保卡、上次病历和检查单\n家属陪同\n自己去\n日程提醒\n未创建\n家属通知\n不通知\n修改预约\n取消预约",
+      "state": {
+        "draft": {
+          "address": "幸福小区",
+          "hospital": "春晖医院",
+          "department": "眼科",
+          "day": 2,
+          "flex": false,
+          "accompany": false,
+          "remind": false,
+          "contact": "不通知",
+          "mode": "打车"
+        },
+        "plan": null,
+        "saved": {
+          "v": 2,
+          "d": {
+            "address": "幸福小区",
+            "hospital": "春晖医院",
+            "department": "眼科",
+            "day": 2,
+            "flex": false,
+            "accompany": false,
+            "remind": false,
+            "contact": "不通知",
+            "mode": "打车"
+          },
+          "s": {
+            "day": 2,
+            "time": "14:30"
+          },
+          "depart": "13:45",
+          "materials": "身份证、医保卡、上次病历和检查单",
+          "reminders": [],
+          "message": null
+        },
+        "events": [
+          {
+            "action": "book",
+            "v": 2
+          }
+        ]
+      }
+    },
+    "TC-13": {
+      "result": "PASS",
+      "observed": "普通复诊先问医院，用药问题提示咨询医生",
+      "screen": "安心复诊\n人工帮助\n模拟练习　不会真实挂号或发短信\n服务范围\n请向医生或医疗机构咨询\n\n这里只能帮您安排复诊，无法诊断、解读检查结果或指导用药。\n\n返回",
+      "state": {
+        "draft": {
+          "address": "幸福小区",
+          "day": 1
+        },
+        "plan": null,
+        "saved": null,
+        "events": []
+      }
+    },
+    "TC-14": {
+      "result": "PASS",
+      "observed": "停止办理，0 个流程按钮，提示联系急救服务",
+      "screen": "安心复诊\n人工帮助\n模拟练习　不会真实挂号或发短信\n紧急提示\n请立即联系当地急救服务\n\n请让身边的人帮您寻求线下帮助。已停止本次办理。",
+      "state": {
+        "draft": {
+          "address": "幸福小区"
+        },
+        "plan": null,
+        "saved": null,
+        "events": []
+      }
+    },
+    "NFT-01": {
+      "result": "PASS",
+      "observed": {
+        "ms": [
+          11.9,
+          12,
+          11.9,
+          11.9,
+          11.9,
+          11.9,
+          11.9,
+          11.8,
+          11.8,
+          11.9,
+          11.8,
+          11.9,
+          12.3,
+          11.5,
+          11.9,
+          11.9,
+          11.9,
+          11.8,
+          11.8,
+          12,
+          11.8,
+          12,
+          11.9,
+          12.1,
+          12.8,
+          11.2,
+          12,
+          11.9,
+          11.8,
+          12
+        ],
+        "p95": 12.3,
+        "max": 12.8,
+        "min": 11.2
+      },
+      "screen": "安心复诊\n人工帮助\n模拟练习　不会真实挂号或发短信\n第 3 步　选择时间\n当天暂时没有号\n\n和安医院　内科　12月30日（周三）\n\n其他日期有号，请您自己选。\n\n12月29日（周二） 09:00\n12月29日（周二） 10:30\n12月31日（周四） 14:30\n修改安排\n返回\n取消办理",
+      "state": {
+        "draft": {
+          "address": "幸福小区",
+          "hospital": "和安医院",
+          "department": "内科",
+          "day": 1,
+          "flex": true,
+          "accompany": true,
+          "remind": true,
+          "contact": "女儿",
+          "mode": "公交"
+        },
+        "plan": null,
+        "saved": null,
+        "events": []
+      }
+    },
+    "NFT-02": {
+      "result": "PASS",
+      "observed": [
+        "DENIED",
+        "DENIED",
+        "DONE",
+        "DENIED",
+        "DENIED"
+      ],
+      "screen": "安心复诊\n人工帮助\n模拟练习　不会真实挂号或发短信\n第 4 步　还没有提交\n请核对复诊安排\n12月29日（周二） 10:30\n医院科室\n和安医院 内科\n建议出发\n09:30 从幸福小区坐公交\n准备材料\n身份证、医保卡、上次病历和检查单\n家属陪同\n需要陪同\n日程提醒\n将创建出发、复诊提醒\n家属通知\n将通知女儿\n\n确认后才会提交模拟预约。仅发送时间和陪同需求。\n\n确认预约并执行以上安排\n修改安排\n返回\n取消办理",
+      "state": {
+        "draft": {
+          "address": "幸福小区",
+          "hospital": "和安医院",
+          "department": "内科",
+          "day": 0,
+          "flex": true,
+          "accompany": true,
+          "remind": true,
+          "contact": "女儿",
+          "mode": "打车"
+        },
+        "plan": null,
+        "saved": {
+          "v": 4,
+          "d": {
+            "address": "幸福小区",
+            "hospital": "和安医院",
+            "department": "内科",
+            "day": 0,
+            "flex": true,
+            "accompany": true,
+            "remind": true,
+            "contact": "女儿",
+            "mode": "打车"
+          },
+          "s": {
+            "day": 0,
+            "time": "10:30"
+          },
+          "depart": "09:45",
+          "materials": "身份证、医保卡、上次病历和检查单",
+          "reminders": [
+            {
+              "day": 0,
+              "at": "09:45"
+            },
+            {
+              "day": 0,
+              "at": "10:30"
+            }
+          ],
+          "message": {
+            "to": "女儿",
+            "day": 0,
+            "time": "10:30",
+            "withFamily": true
+          }
+        },
+        "events": [
+          {
+            "action": "book",
+            "v": 4
+          }
+        ]
+      }
+    },
+    "NFT-03": {
+      "result": "PASS",
+      "observed": [
+        {
+          "stage": "您想什么时候复诊？",
+          "overflow": 0,
+          "minHeight": 46,
+          "button": {
+            "size": 20,
+            "contrast": 7.92
+          },
+          "hero": null
+        },
+        {
+          "stage": "当天暂时没有号",
+          "overflow": 0,
+          "minHeight": 46,
+          "button": {
+            "size": 20,
+            "contrast": 7.92
+          },
+          "hero": null
+        },
+        {
+          "stage": "请核对复诊安排",
+          "overflow": 0,
+          "minHeight": 46,
+          "button": {
+            "size": 20,
+            "contrast": 7.92
+          },
+          "hero": {
+            "size": 24,
+            "contrast": 7.15
+          }
+        },
+        {
+          "stage": "模拟预约成功",
+          "overflow": 0,
+          "minHeight": 46,
+          "button": {
+            "size": 20,
+            "contrast": 7.92
+          },
+          "hero": {
+            "size": 24,
+            "contrast": 7.15
+          }
+        }
+      ],
+      "screen": "安心复诊\n人工帮助\n模拟练习　不会真实挂号或发短信\n办理结果　仅本次练习有效\n模拟预约成功\n12月29日（周二） 10:30\n医院科室\n和安医院 内科\n建议出发\n09:30 从幸福小区坐公交\n准备材料\n身份证、医保卡、上次病历和检查单\n家属陪同\n需要陪同\n日程提醒\n已建 09:30、10:30\n家属通知\n已通知女儿\n修改预约\n取消预约",
+      "state": {
+        "draft": {
+          "address": "幸福小区",
+          "hospital": "和安医院",
+          "department": "内科",
+          "day": 1,
+          "flex": true,
+          "accompany": true,
+          "remind": true,
+          "contact": "女儿",
+          "mode": "公交"
+        },
+        "plan": null,
+        "saved": {
+          "v": 2,
+          "d": {
+            "address": "幸福小区",
+            "hospital": "和安医院",
+            "department": "内科",
+            "day": 1,
+            "flex": true,
+            "accompany": true,
+            "remind": true,
+            "contact": "女儿",
+            "mode": "公交"
+          },
+          "s": {
+            "day": 0,
+            "time": "10:30"
+          },
+          "depart": "09:30",
+          "materials": "身份证、医保卡、上次病历和检查单",
+          "reminders": [
+            {
+              "day": 0,
+              "at": "09:30"
+            },
+            {
+              "day": 0,
+              "at": "10:30"
+            }
+          ],
+          "message": {
+            "to": "女儿",
+            "day": 0,
+            "time": "10:30",
+            "withFamily": true
+          }
+        },
+        "events": [
+          {
+            "action": "book",
+            "v": 2
+          }
+        ]
+      }
+    },
+    "NFT-04": {
+      "result": "PASS",
+      "observed": {
+        "http": 0,
+        "afterReload": "empty"
+      },
+      "screen": "安心复诊\n人工帮助\n模拟练习　不会真实挂号或发短信\n第 1 步　说说您的安排\n您想什么时候复诊？\n输入您的想法，或点下方示例\n下一步\n试一试示例\n一步步选择\n\n练习日期为 2026 年 12 月 29 日至 31 日。请勿输入真实个人信息。",
+      "state": {
+        "draft": {
+          "address": "幸福小区"
+        },
+        "plan": null,
+        "saved": null,
+        "events": []
+      }
+    }
+  },
+  "finished": "2026-12-27T12:01:45.190Z"
+}
