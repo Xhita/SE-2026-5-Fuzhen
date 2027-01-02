@@ -1,0 +1,8 @@
+{
+  "name": "se-2026-5-fuzhen",
+  "version": "1.0.0",
+  "private": true,
+  "description": "安心复诊离线模拟演示及浏览器测试",
+  "scripts": { "test": "node tests/run.cjs" },
+  "devDependencies": { "playwright": "1.62.1" }
+}

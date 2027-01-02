@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; connect-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'">
+<title>安心复诊 · 模拟办理</title>
+<link href="./style.css" rel="stylesheet">
+<body>
+<main>
+<header>
+  <div class="brand"><svg aria-hidden="true" viewBox="0 0 36 36" width="37" height="37"><rect x="1" y="1" width="34" height="34" rx="10" fill="#005C52"/><path d="M10 10H26V26H10Z M14 7v6m8-6v6M10 15h16M14 20l3 3 5-5" stroke="#fff" stroke-width="2" fill="none" stroke-linejoin="round" stroke-linecap="round"/></svg>安心复诊</div>
+  <button class="link" id="help">人工帮助</button>
+</header>
+<div class="demo">模拟练习　不会真实挂号或发短信</div>
+<section id="stage" role="region" aria-live="polite" aria-label="办理内容"></section>
+<footer id="nav"></footer>
+</main>
+<dialog aria-labelledby="help-title">
+<h2 id="help-title">请身边的人帮忙</h2>
+<p>请让家人或医院服务台工作人员帮您核对信息。这里没有接通人工客服。</p>
+<p>如遇紧急情况，请及时联系当地急救服务。</p>
+<button id="close" class="primary">返回办理</button>
+</dialog>
+<script src="engine.js"></script><script src="ui.js"></script>
+</body></html>
